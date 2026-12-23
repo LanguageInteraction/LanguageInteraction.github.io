@@ -20,6 +20,15 @@ papers:
     links:
       - label: arXiv
         url: https://arxiv.org/abs/2606.06614
+  - title: "Vibe Lawyering: Investigating and Reimagining How Legal Laypersons Use AI Systems for Access to Justice"
+    authors: Ziheng Huang, Hari Sundaram, Tal August
+    venue: CHI
+    year: 2027
+    type: peer-reviewed
+    key: huang2027vibe
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2612.32720
 
   - title: From Words to Widgets for Controllable LLM Generation
     authors: Chao Zhang, Yiren Liu, Lunyiu Nie, Jeffrey M. Rzeszotarski, Yun Huang, Tal August
