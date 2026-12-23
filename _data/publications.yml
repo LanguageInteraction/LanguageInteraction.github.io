@@ -11,6 +11,16 @@
 # the page links the published version. Settings live in _config.yml.
 
 papers:
+  - title: Re-Centering Humans in LLM Personalization
+    authors: Lechen Zhang, Jiarui Liu, Tal August
+    venue: ICLR
+    year: 2027
+    type: peer-reviewed
+    key: zhang2026recenterin
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2606.06614
+
   - title: From Words to Widgets for Controllable LLM Generation
     authors: Chao Zhang, Yiren Liu, Lunyiu Nie, Jeffrey M. Rzeszotarski, Yun Huang, Tal August
     venue: UIST
@@ -72,16 +82,6 @@ papers:
     links:
       - label: arXiv
         url: https://arxiv.org/abs/2606.06788
-
-  - title: Re-Centering Humans in LLM Personalization
-    authors: Lechen Zhang, Jiarui Liu, Tal August
-    venue: ArXiv
-    year: 2026
-    type: preprint
-    key: zhang2026recenterin
-    links:
-      - label: arXiv
-        url: https://arxiv.org/abs/2606.06614
 
   - title: "From Crafting Text to Crafting Thought: Grounding Intelligent Writing Support to Writing Center Pedagogy"
     authors: Yijun Liu, John Gallagher, Sarah Sterman, Tal August
